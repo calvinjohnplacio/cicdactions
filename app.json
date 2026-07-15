@@ -16,7 +16,6 @@
       "supportsTablet": true
     },
     "android": {
-      "package": "com.cjdevs.simplernapp",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
@@ -25,17 +24,15 @@
     "web": {
       "favicon": "./assets/favicon.png"
     },
-    "updates": {
-      "url": "https://u.expo.dev/582c26a3-c845-4c1b-94ce-b9fd4d7c2186"
-    },
+    "updates": {},
     "runtimeVersion": {
       "policy": "appVersion"
     },
     "extra": {
       "eas": {
-        "projectId": "582c26a3-c845-4c1b-94ce-b9fd4d7c2186"
+        "projectId": "66610540-f1d0-426a-a9a7-2623ded8c789"
       }
     },
-    "owner": "cjdevs"
+    "owner": "csscsc"
   }
 }
