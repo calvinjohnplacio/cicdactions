@@ -13,9 +13,11 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.csscsc.simplernapp"
     },
     "android": {
+      "package": "com.csscsc.simplernapp",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
@@ -28,7 +30,7 @@
       "url": "https://u.expo.dev/66610540-f1d0-426a-a9a7-2623ded8c789"
     },
     "runtimeVersion": {
-      "policy": "appVersion" 
+      "policy": "appVersion"
     },
     "extra": {
       "eas": {
