@@ -24,9 +24,11 @@
     "web": {
       "favicon": "./assets/favicon.png"
     },
-    "updates": {},
+    "updates": {
+      "url": "https://u.expo.dev/66610540-f1d0-426a-a9a7-2623ded8c789"
+    },
     "runtimeVersion": {
-      "policy": "appVersion"
+      "policy": "appVersion" 
     },
     "extra": {
       "eas": {
