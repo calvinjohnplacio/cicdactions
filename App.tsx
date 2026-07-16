@@ -51,7 +51,7 @@ export default function App() {
     </SafeAreaProvider>
   );
 }
-
+//style
 const styles = StyleSheet.create({
   safeArea: {
     flex: 1,
